@@ -1,0 +1,7 @@
+=HYPERLINK("https://seulink.com", "Abrir Dashboard")
+
+
+index.html
+
+
+Todos os arquivos
